@@ -119,3 +119,10 @@ See my [detailed technical skills](./skills/skills.md).
 ---
 
 > _Open to collaborations, consulting, and innovative projects in AI, ML, and computational biology. Let’s connect!_
+
+## License
+
+Original portfolio work is covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Third-party code, assets, challenge materials and datasets retain their own terms.
+These include the MosquitoAlert starter kit, the Spotify Million Playlist Dataset
+and [YOLOv5](projects/data_science/MosquitoAlert2023/my_models/torch_hub_cache/yolov5/LICENSE).

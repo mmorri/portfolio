@@ -2,7 +2,7 @@
 
 A full-stack application for monitoring email communications and detecting sensitive information (PII) with ML-powered detection, real-time updates, and a modern React dashboard.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Node](https://img.shields.io/badge/node-%3E%3D18-green.svg)
 ![TypeScript](https://img.shields.io/badge/typescript-5.x-blue.svg)
 
@@ -345,7 +345,7 @@ npm run preview          # Preview build
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ## Author
 

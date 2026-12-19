@@ -40,7 +40,7 @@
     "ai"
   ],
   "author": "Maurizio Morri",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@prisma/client": "^5.22.0",
     "@tensorflow/tfjs": "^4.22.0",

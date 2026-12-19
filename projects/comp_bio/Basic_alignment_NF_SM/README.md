@@ -155,7 +155,7 @@ python utils/generate_config.py --data_dir examples/exome/ --ref_genome referenc
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ## Citation
 
